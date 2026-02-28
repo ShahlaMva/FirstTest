@@ -1,0 +1,227 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Acer\\OneDrive\\Desktop\\WepApi\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{44C33B72-47EF-A6D3-A732-77940D36BB75}|WepApi\\WepApi.csproj|c:\\users\\acer\\onedrive\\desktop\\wepapi\\wepapi\\controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{44C33B72-47EF-A6D3-A732-77940D36BB75}|WepApi\\WepApi.csproj|solutionrelative:wepapi\\controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{44C33B72-47EF-A6D3-A732-77940D36BB75}|WepApi\\WepApi.csproj|c:\\users\\acer\\onedrive\\desktop\\wepapi\\wepapi\\controllers\\categorycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{44C33B72-47EF-A6D3-A732-77940D36BB75}|WepApi\\WepApi.csproj|solutionrelative:wepapi\\controllers\\categorycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{44C33B72-47EF-A6D3-A732-77940D36BB75}|WepApi\\WepApi.csproj|c:\\users\\acer\\onedrive\\desktop\\wepapi\\wepapi\\helpers\\mappingprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{44C33B72-47EF-A6D3-A732-77940D36BB75}|WepApi\\WepApi.csproj|solutionrelative:wepapi\\helpers\\mappingprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{44C33B72-47EF-A6D3-A732-77940D36BB75}|WepApi\\WepApi.csproj|c:\\users\\acer\\onedrive\\desktop\\wepapi\\wepapi\\dtos\\products\\productupdatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{44C33B72-47EF-A6D3-A732-77940D36BB75}|WepApi\\WepApi.csproj|solutionrelative:wepapi\\dtos\\products\\productupdatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{44C33B72-47EF-A6D3-A732-77940D36BB75}|WepApi\\WepApi.csproj|c:\\users\\acer\\onedrive\\desktop\\wepapi\\wepapi\\dtos\\products\\productdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{44C33B72-47EF-A6D3-A732-77940D36BB75}|WepApi\\WepApi.csproj|solutionrelative:wepapi\\dtos\\products\\productdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{44C33B72-47EF-A6D3-A732-77940D36BB75}|WepApi\\WepApi.csproj|c:\\users\\acer\\onedrive\\desktop\\wepapi\\wepapi\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{44C33B72-47EF-A6D3-A732-77940D36BB75}|WepApi\\WepApi.csproj|solutionrelative:wepapi\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{44C33B72-47EF-A6D3-A732-77940D36BB75}|WepApi\\WepApi.csproj|c:\\users\\acer\\onedrive\\desktop\\wepapi\\wepapi\\model\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{44C33B72-47EF-A6D3-A732-77940D36BB75}|WepApi\\WepApi.csproj|solutionrelative:wepapi\\model\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{44C33B72-47EF-A6D3-A732-77940D36BB75}|WepApi\\WepApi.csproj|c:\\users\\acer\\onedrive\\desktop\\wepapi\\wepapi\\dtos\\products\\productcreatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{44C33B72-47EF-A6D3-A732-77940D36BB75}|WepApi\\WepApi.csproj|solutionrelative:wepapi\\dtos\\products\\productcreatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{44C33B72-47EF-A6D3-A732-77940D36BB75}|WepApi\\WepApi.csproj|c:\\users\\acer\\onedrive\\desktop\\wepapi\\wepapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{44C33B72-47EF-A6D3-A732-77940D36BB75}|WepApi\\WepApi.csproj|solutionrelative:wepapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{44C33B72-47EF-A6D3-A732-77940D36BB75}|WepApi\\WepApi.csproj|c:\\users\\acer\\onedrive\\desktop\\wepapi\\wepapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{44C33B72-47EF-A6D3-A732-77940D36BB75}|WepApi\\WepApi.csproj|solutionrelative:wepapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{44C33B72-47EF-A6D3-A732-77940D36BB75}|WepApi\\WepApi.csproj|c:\\users\\acer\\onedrive\\desktop\\wepapi\\wepapi\\model\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{44C33B72-47EF-A6D3-A732-77940D36BB75}|WepApi\\WepApi.csproj|solutionrelative:wepapi\\model\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{44C33B72-47EF-A6D3-A732-77940D36BB75}|WepApi\\WepApi.csproj|c:\\users\\acer\\onedrive\\desktop\\wepapi\\wepapi\\dtos\\categories\\categorycreatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{44C33B72-47EF-A6D3-A732-77940D36BB75}|WepApi\\WepApi.csproj|solutionrelative:wepapi\\dtos\\categories\\categorycreatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1507159233:0:{83107a3e-496a-485e-b455-16ddb978e55e}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ProductUpdateDto.cs",
+              "DocumentMoniker": "C:\\Users\\Acer\\OneDrive\\Desktop\\WepApi\\WepApi\\Dtos\\Products\\ProductUpdateDto.cs",
+              "RelativeDocumentMoniker": "WepApi\\Dtos\\Products\\ProductUpdateDto.cs",
+              "ToolTip": "C:\\Users\\Acer\\OneDrive\\Desktop\\WepApi\\WepApi\\Dtos\\Products\\ProductUpdateDto.cs",
+              "RelativeToolTip": "WepApi\\Dtos\\Products\\ProductUpdateDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-02T15:17:01.275Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ProductController.cs",
+              "DocumentMoniker": "C:\\Users\\Acer\\OneDrive\\Desktop\\WepApi\\WepApi\\Controllers\\ProductController.cs",
+              "RelativeDocumentMoniker": "WepApi\\Controllers\\ProductController.cs",
+              "ToolTip": "C:\\Users\\Acer\\OneDrive\\Desktop\\WepApi\\WepApi\\Controllers\\ProductController.cs*",
+              "RelativeToolTip": "WepApi\\Controllers\\ProductController.cs*",
+              "ViewState": "AgIAACwAAAAAAAAAAAAAADsAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-02T14:13:45.618Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "CategoryController.cs",
+              "DocumentMoniker": "C:\\Users\\Acer\\OneDrive\\Desktop\\WepApi\\WepApi\\Controllers\\CategoryController.cs",
+              "RelativeDocumentMoniker": "WepApi\\Controllers\\CategoryController.cs",
+              "ToolTip": "C:\\Users\\Acer\\OneDrive\\Desktop\\WepApi\\WepApi\\Controllers\\CategoryController.cs",
+              "RelativeToolTip": "WepApi\\Controllers\\CategoryController.cs",
+              "ViewState": "AgIAACEAAAAAAAAAAAAAAEgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-03T09:00:45.655Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\Acer\\OneDrive\\Desktop\\WepApi\\WepApi\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "WepApi\\Data\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\Acer\\OneDrive\\Desktop\\WepApi\\WepApi\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "WepApi\\Data\\AppDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-03T08:18:48.316Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ProductDto.cs",
+              "DocumentMoniker": "C:\\Users\\Acer\\OneDrive\\Desktop\\WepApi\\WepApi\\Dtos\\Products\\ProductDto.cs",
+              "RelativeDocumentMoniker": "WepApi\\Dtos\\Products\\ProductDto.cs",
+              "ToolTip": "C:\\Users\\Acer\\OneDrive\\Desktop\\WepApi\\WepApi\\Dtos\\Products\\ProductDto.cs",
+              "RelativeToolTip": "WepApi\\Dtos\\Products\\ProductDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-02T14:33:39.643Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "MappingProfile.cs",
+              "DocumentMoniker": "C:\\Users\\Acer\\OneDrive\\Desktop\\WepApi\\WepApi\\Helpers\\MappingProfile.cs",
+              "RelativeDocumentMoniker": "WepApi\\Helpers\\MappingProfile.cs",
+              "ToolTip": "C:\\Users\\Acer\\OneDrive\\Desktop\\WepApi\\WepApi\\Helpers\\MappingProfile.cs",
+              "RelativeToolTip": "WepApi\\Helpers\\MappingProfile.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAwBMAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-02T07:13:09.744Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Product.cs",
+              "DocumentMoniker": "C:\\Users\\Acer\\OneDrive\\Desktop\\WepApi\\WepApi\\Model\\Product.cs",
+              "RelativeDocumentMoniker": "WepApi\\Model\\Product.cs",
+              "ToolTip": "C:\\Users\\Acer\\OneDrive\\Desktop\\WepApi\\WepApi\\Model\\Product.cs",
+              "RelativeToolTip": "WepApi\\Model\\Product.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-03T08:18:37.48Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ProductCreateDto.cs",
+              "DocumentMoniker": "C:\\Users\\Acer\\OneDrive\\Desktop\\WepApi\\WepApi\\Dtos\\Products\\ProductCreateDto.cs",
+              "RelativeDocumentMoniker": "WepApi\\Dtos\\Products\\ProductCreateDto.cs",
+              "ToolTip": "C:\\Users\\Acer\\OneDrive\\Desktop\\WepApi\\WepApi\\Dtos\\Products\\ProductCreateDto.cs",
+              "RelativeToolTip": "WepApi\\Dtos\\Products\\ProductCreateDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-02T14:16:16.131Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Acer\\OneDrive\\Desktop\\WepApi\\WepApi\\Program.cs",
+              "RelativeDocumentMoniker": "WepApi\\Program.cs",
+              "ToolTip": "C:\\Users\\Acer\\OneDrive\\Desktop\\WepApi\\WepApi\\Program.cs",
+              "RelativeToolTip": "WepApi\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-03T09:28:00.144Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Category.cs",
+              "DocumentMoniker": "C:\\Users\\Acer\\OneDrive\\Desktop\\WepApi\\WepApi\\Model\\Category.cs",
+              "RelativeDocumentMoniker": "WepApi\\Model\\Category.cs",
+              "ToolTip": "C:\\Users\\Acer\\OneDrive\\Desktop\\WepApi\\WepApi\\Model\\Category.cs",
+              "RelativeToolTip": "WepApi\\Model\\Category.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-03T08:18:44.095Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\Acer\\OneDrive\\Desktop\\WepApi\\WepApi\\appsettings.json",
+              "RelativeDocumentMoniker": "WepApi\\appsettings.json",
+              "ToolTip": "C:\\Users\\Acer\\OneDrive\\Desktop\\WepApi\\WepApi\\appsettings.json",
+              "RelativeToolTip": "WepApi\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-02-03T09:36:02.897Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "CategoryCreateDto.cs",
+              "DocumentMoniker": "C:\\Users\\Acer\\OneDrive\\Desktop\\WepApi\\WepApi\\Dtos\\Categories\\CategoryCreateDto.cs",
+              "RelativeDocumentMoniker": "WepApi\\Dtos\\Categories\\CategoryCreateDto.cs",
+              "ToolTip": "C:\\Users\\Acer\\OneDrive\\Desktop\\WepApi\\WepApi\\Dtos\\Categories\\CategoryCreateDto.cs",
+              "RelativeToolTip": "WepApi\\Dtos\\Categories\\CategoryCreateDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-03T09:09:29.724Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
